@@ -107,6 +107,7 @@ Input Image → OCR → [text, bbox, confidence]
 ---
 
 ## 🧩 Repository Structure
+``` bash
 vietdoc-vlm/
 │
 ├── src/
@@ -124,7 +125,7 @@ vietdoc-vlm/
 │
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## 📚 References
