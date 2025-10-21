@@ -101,7 +101,6 @@ Input Image → OCR → [text, bbox, confidence]
 - [ ] Release fine-tuned Vietnamese Donut model  
 - [ ] Build RAG-style document chatbot for multi-file Q&A  
 - [ ] Support handwritten text recognition  
-- [ ] Integrate with ERPNext / WOODA inventory system  
 - [ ] Publish benchmark on Vietnamese DocVQA dataset  
 
 ---
